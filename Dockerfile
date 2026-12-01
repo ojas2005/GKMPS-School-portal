@@ -20,7 +20,7 @@ COPY src/ src/
 RUN dotnet publish src/SchoolERP.Api/SchoolERP.Api.csproj -c Release -a $TARGETARCH -o /app/publish --no-restore -p:DebugType=None -p:DebugSymbols=false
 
 # ---------- Runtime stage ----------
-FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS final
+FROM mcr.microsoft.com/dotnet/aspnet:11.0 AS final
 WORKDIR /app
 ENV ASPNETCORE_URLS=http://+:8080
 EXPOSE 8080
