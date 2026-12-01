@@ -4,7 +4,7 @@
 # ---------- Build stage ----------
 # Runs on the build machine's own architecture and cross-compiles for the target, so building
 # an amd64 image on an Apple Silicon Mac doesn't run the .NET SDK under emulation.
-FROM --platform=$BUILDPLATFORM mcr.microsoft.com/dotnet/sdk:10.0 AS build
+FROM --platform=$BUILDPLATFORM mcr.microsoft.com/dotnet/sdk:11.0 AS build
 ARG TARGETARCH
 WORKDIR /src
 
